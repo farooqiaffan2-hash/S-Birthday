@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sara's Birthday Wish Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec135b",
+                        "soft-pink": "#fdf2f5",
+                        "background-dark": "#221016",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+        }.pattern-bg {
+            background-color: #fdf2f5;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDIg_ixWPFKa5u_KTilAHbOnUhmbX4abz12fOQYUBVNlAB6l_fCVwfudp2dPe2mKf3pW6J8nLLTqgDLdXkL3-z9_RkBPrBPbBPAGaXlcGbElNPDIUV89xQnuyvKS0vpHF0q2Anp2XGKTlv9zdB4-cS7rUWuaN8xqD791OB8e5zmiYo2QNd1_FYz-eCXizsSneFSRMlBGYtplSxPM_ZBFXDwdfOnBqDmity6sYbFunkC0vihdgzrPW1KEUTWc24J6CI2CtZhfFNp3nEK);
+            background-repeat: repeat;
+            background-attachment: fixed;
+        }
+        .dark .pattern-bg {
+            background-color: #221016;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDoCQedhyxkAL703C-ViGp49K6ICLDxMtYSr_x0_vgJzSAcnuvTSVI9DKhzDR_tVe88u0PyDF1Y7MlM74nv2YC9a8DVPxeH9K1GUlDiRoVX7k3hnEccVHmcUU4VqgQ7QPPxowOjpd6c541XHUE8J8PHHGOpwwktZtbnKWJqr1X_isplS9k-3g3fxmlAc597fCd0nWiqvifcLrWEaC2o3945JA2filIGb2aqEMiu7rg-sItWXGkSwKyrwXVUEDd08tYCaMhTZSvsmd5I);
+        }
+        .confetti-overlay {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            background-image: radial-gradient(circle, #ec135b 1px, transparent 1px), radial-gradient(circle, #ffb6c1 1px, transparent 1px);
+            background-size: 40px 40px, 60px 60px;
+            background-position: 0 0, 20px 20px;
+            opacity: 0.15;
+            z-index: 1;
+        }
+        #wish-content {
+            display: none;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        #main-checkbox {
+            display: none;
+        }
+        #main-checkbox:checked ~ #bunny-trigger {
+            display: none;
+        }
+        #main-checkbox:checked ~ #wish-content {
+            display: block;
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-display text-[#1b0d12] dark:text-pink-50 min-h-screen relative overflow-x-hidden pattern-bg">
+<div class="confetti-overlay"></div>
+<div class="relative flex min-h-screen w-full flex-col z-10">
+<main class="flex-1 flex flex-col items-center justify-center px-4 py-12">
+<div class="max-w-[800px] w-full flex flex-col items-center text-center">
+<input class="hidden" id="main-checkbox" type="checkbox"/>
+<label class="group relative flex flex-col items-center cursor-pointer transition-all duration-300 hover:scale-105" for="main-checkbox" id="bunny-trigger">
+<div class="w-64 h-64 md:w-80 md:h-80 bg-white/95 dark:bg-pink-900/40 rounded-full flex items-center justify-center shadow-2xl shadow-primary/10 border-4 border-white backdrop-blur-md">
+<span class="material-symbols-outlined text-[160px] md:text-[200px] text-primary" style="font-variation-settings: 'FILL' 0, 'wght' 200;">cruelty_free</span>
+</div>
+<div class="mt-8 bg-primary text-white px-8 py-3 rounded-full font-bold shadow-lg animate-bounce">
+                        Tap the Bunny! 🐰
+                    </div>
+</label>
+<div class="bg-white/95 dark:bg-background-dark/95 backdrop-blur-2xl p-8 md:p-16 rounded-xl shadow-2xl border border-white" id="wish-content">
+<div class="flex justify-center mb-8">
+<div class="flex -space-x-4">
+<div class="w-16 h-16 rounded-full border-4 border-white dark:border-background-dark bg-cover bg-center overflow-hidden shadow-md" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuATyqMfKKp6WciCYOshhwBKygFRYBEJG2dDM-b7t4JvzsZZRPNNzcitM5BG1TF1SKfqREClQia-bHmNb_8WyKB8CkcqJn15HqAVQKiyO5shZZWHpROqSHoGVP9xyk4zqYfTW5BlEFcrnxkfyMONJ_YoHJAnnsqSV6WguPH1XxKgRWvFjN2RpdjDP0foV459fjMR9wrxwdjUJMCw43GCNc3niH6vEeX3sL69baypzZxBV3x7oUuROjGS0gkRzD-u7glXe65rCWLf4-MK')"></div>
+<div class="w-16 h-16 rounded-full border-4 border-white dark:border-background-dark bg-cover bg-center overflow-hidden shadow-md" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA50_B70EafEKWgCs-ETKRy56NSqMpmPHNjfAzqgZh35Z1yMilGkO0D3-NHPUruAVj5e4c-IRP9KwZ8VrsErLKlkN-wOeoU9fYmkCFSLppWdYT9cATumkxVJQ1Nre3KIilLYPfBAw5uIWOw0G4MKDPLNDPhueYQYcEkiQ5ctLESmiEj5aCX3-poK0V_NkeyiudXgl3gcBxLjWMq6w5iLRFPfSfeP2zzzuX5U5V8VzfxwFwMliDlFdDaBGMBXHq6T1-TLmbbTBbHqGiz')"></div>
+<div class="w-16 h-16 rounded-full border-4 border-white dark:border-background-dark bg-primary flex items-center justify-center text-white shadow-md">
+<span class="material-symbols-outlined">celebration</span>
+</div>
+</div>
+</div>
+<h1 class="text-primary text-3xl md:text-4xl font-extrabold mb-8 leading-tight tracking-tight uppercase">
+                        Happy 21st My Bunny! 🐰
+                    </h1>
+<div class="space-y-6 text-lg md:text-xl text-[#1b0d12] dark:text-pink-100 leading-relaxed text-left">
+<p>
+<span class="text-primary font-bold">HAPPY 21ST MY BUNNY!</span> still can’t believe we’re both 21 now. I honestly love how we keep matching our age every year :D its always so nice.
+                        </p>
+<p>
+                            You’re someone really special to me, and I love you so much my babygirl and I always will. I just wanted to do something different for you this year, and this idea came to me. I really hope you like it.
+                        </p>
+<p>
+                            I know the past few days haven’t been the easiest for you... and I hope something like this can make you smile, i always want that. Thank you for being such an amazing girlfriend and for caring the way you do. I’m so grateful for you, and so thankful that I have you in my life. I honestly don’t know what I’d do without you.
+                        </p>
+</div>
+<div class="mt-12">
+<a class="inline-flex bg-primary hover:bg-primary/90 text-white text-lg font-bold px-12 py-5 rounded-full transition-all hover:scale-105 shadow-xl shadow-primary/30 items-center gap-3 mx-auto no-underline" href="sarathree.html">
+<span>click here for a surprise</span>
+<span class="material-symbols-outlined">auto_awesome</span>
+</a>
+</div>
+</div>
+</div>
+</main>
+</div>
+<div class="fixed bottom-10 left-10 opacity-30 pointer-events-none z-0">
+<span class="material-symbols-outlined text-6xl text-primary">cake</span>
+</div>
+<div class="fixed top-10 right-10 opacity-30 pointer-events-none z-0">
+<span class="material-symbols-outlined text-6xl text-primary">stars</span>
+</div>
+<div class="fixed bottom-10 right-10 opacity-30 pointer-events-none z-0">
+<span class="material-symbols-outlined text-8xl text-primary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+
+</body></html>

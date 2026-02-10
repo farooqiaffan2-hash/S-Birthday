@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Happy Birthday Sara</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&amp;family=Quicksand:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "soft-pink": "#ffe4e9",
+                        "kitty-pink": "#ff85a1",
+                        "text-pink": "#ec135b",
+                        "cute-purple": "#b39ddb",
+                    },
+                    fontFamily: {
+                        "cute": ["Fredoka One", "cursive"],
+                        "body": ["Quicksand", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --kitty-bg: #ffe4e9
+        }
+        body {
+            background-color: var(--kitty-bg);
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
+            position: relative;
+        }
+        .playful-pattern {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAu5m7o8RMMm7LPbTAEduppfQPp-oDFGJQcmSgpDrWr78nuWYbAuCFiXpubyYiu9Y96PKlyrwMVtqxSGYbhP7ZLtiH08lrp10UylZiO6S-VcIMfL6jWeObHsiHk1fC_7mbp_6tUD4QXnjIcpTsC9fm4GlDKnB58obp4ovQYxKM2dAa5ooCVgVqF1njGK3gneY_fr3sKmfaJFpD9diSIldigg9nlYRLtCfoHCGiPlXexol1vewiwgXQdkx-eGBBmn1BCnY6V6yNq6Dez), url(image-a08316260f3e498687a4175787627da9);
+            background-position: center;
+            background-repeat: repeat;
+            background-size: 100px, 120px;
+            opacity: 0.15;
+            pointer-events: none;
+        }
+        .glow-text {
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.9), 4px 4px 0 rgba(236, 19, 91, 0.1);
+        }
+        .ribbon-falling {
+            position: absolute;
+            width: 12px;
+            height: 40px;
+            clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 50% 85%, 0% 100%);
+        }
+        .balloon-wrap {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .balloon-body {
+            width: 60px;
+            height: 75px;
+            border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+            position: relative;
+        }
+        .balloon-string {
+            width: 2px;
+            height: 40px;
+            background: rgba(0,0,0,0.1);
+        }
+        .floating-element {
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="font-body overflow-hidden">
+<div class="playful-pattern"></div>
+<div class="fixed inset-0 floating-element overflow-hidden">
+<span class="material-symbols-outlined absolute text-6xl text-kitty-pink bottom-[15%] left-[10%] rotate-12 opacity-40">cruelty_free</span>
+<span class="material-symbols-outlined absolute text-7xl text-kitty-pink top-[20%] right-[15%] -rotate-12 opacity-40">cruelty_free</span>
+<span class="material-symbols-outlined absolute text-5xl text-kitty-pink top-[40%] left-[5%] rotate-[-45deg] opacity-30">cruelty_free</span>
+<span class="material-symbols-outlined absolute text-8xl text-kitty-pink bottom-[5%] right-[5%] opacity-40">cruelty_free</span>
+<span class="material-symbols-outlined absolute text-4xl text-kitty-pink top-[10%] left-[45%] rotate-[-15deg] opacity-30">cruelty_free</span>
+<span class="material-symbols-outlined absolute text-9xl text-kitty-pink top-[60%] left-[30%] rotate-[20deg] opacity-20">cruelty_free</span>
+<div class="balloon-wrap left-[5%] top-[10%] -rotate-12">
+<div class="balloon-body bg-pink-300"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="balloon-wrap left-[12%] top-[15%] rotate-6 scale-75">
+<div class="balloon-body bg-purple-300"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="balloon-wrap right-[10%] top-[8%] rotate-12">
+<div class="balloon-body bg-pink-400"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="balloon-wrap right-[18%] top-[25%] -rotate-6 scale-90">
+<div class="balloon-body bg-purple-400"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="balloon-wrap left-[8%] bottom-[20%] -rotate-6 scale-110">
+<div class="balloon-body bg-pink-400"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="balloon-wrap right-[15%] bottom-[15%] rotate-12 scale-125">
+<div class="balloon-body bg-purple-300"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="ribbon-falling bg-kitty-pink top-[5%] left-[25%] rotate-[15deg]"></div>
+<div class="ribbon-falling bg-cute-purple top-[12%] right-[30%] rotate-[-10deg]"></div>
+<div class="ribbon-falling bg-kitty-pink bottom-[25%] left-[40%] rotate-[25deg]"></div>
+<div class="ribbon-falling bg-cute-purple top-[45%] left-[15%] rotate-[-15deg]"></div>
+<div class="ribbon-falling bg-kitty-pink top-[60%] right-[20%] rotate-[-35deg]"></div>
+<div class="ribbon-falling bg-cute-purple bottom-[10%] right-[45%] rotate-[5deg]"></div>
+<div class="ribbon-falling bg-kitty-pink top-[80%] left-[20%] rotate-[45deg]"></div>
+<div class="ribbon-falling bg-cute-purple top-[30%] right-[5%] rotate-[-20deg]"></div>
+<div class="ribbon-falling bg-kitty-pink bottom-[5%] left-[10%] rotate-[15deg]"></div>
+<div class="ribbon-falling bg-cute-purple top-[25%] left-[50%] rotate-[10deg]"></div>
+<div class="ribbon-falling bg-kitty-pink bottom-[30%] right-[25%] rotate-[-20deg]"></div>
+<span class="material-symbols-outlined absolute text-5xl text-text-pink top-10 left-10 opacity-30">favorite</span>
+<span class="material-symbols-outlined absolute text-4xl text-text-pink top-20 right-20 opacity-30">auto_awesome</span>
+<span class="material-symbols-outlined absolute text-6xl text-text-pink bottom-40 left-20 opacity-30">celebration</span>
+<span class="material-symbols-outlined absolute text-5xl text-text-pink bottom-20 right-1/4 opacity-30">cake</span>
+<span class="material-symbols-outlined absolute text-4xl text-text-pink top-1/2 left-[12%] opacity-30">star</span>
+<span class="material-symbols-outlined absolute text-4xl text-text-pink bottom-1/3 right-[5%] opacity-30">flutter_dash</span>
+</div>
+<div class="relative z-10 flex flex-col items-center justify-center h-screen py-16 px-4">
+<div class="text-center space-y-4 relative">
+<div class="absolute -left-16 top-1/2 -translate-y-1/2 flex flex-col gap-4">
+<div class="balloon-wrap scale-110 -rotate-12 relative -left-8">
+<div class="balloon-body bg-pink-400 shadow-lg"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="balloon-wrap scale-90 rotate-6 relative -left-4">
+<div class="balloon-body bg-purple-300 shadow-md"></div>
+<div class="balloon-string"></div>
+</div>
+</div>
+<div class="absolute -right-16 top-1/2 -translate-y-1/2 flex flex-col gap-4">
+<div class="balloon-wrap scale-125 rotate-12 relative -right-10">
+<div class="balloon-body bg-purple-400 shadow-lg"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="balloon-wrap scale-75 -rotate-6 relative -right-4">
+<div class="balloon-body bg-pink-200 shadow-md"></div>
+<div class="balloon-string"></div>
+</div>
+</div>
+<span class="material-symbols-outlined absolute -top-8 -left-4 text-5xl text-kitty-pink -rotate-12 z-20">cruelty_free</span>
+<span class="material-symbols-outlined absolute -bottom-10 -right-2 text-6xl text-kitty-pink rotate-12 z-20">cruelty_free</span>
+<span class="material-symbols-outlined absolute top-[25%] right-[-60px] text-5xl text-kitty-pink rotate-[-15deg] opacity-90 hidden md:block">cruelty_free</span>
+<div class="ribbon-falling bg-kitty-pink -top-12 left-1/4 rotate-12"></div>
+<div class="ribbon-falling bg-cute-purple -top-8 right-1/3 rotate-[-15deg]"></div>
+<div class="ribbon-falling bg-kitty-pink bottom-0 -left-12 rotate-[35deg] scale-150"></div>
+<div class="ribbon-falling bg-cute-purple bottom-12 -right-8 rotate-[-25deg] scale-125"></div>
+<h1 class="font-cute text-text-pink text-7xl md:text-9xl glow-text mb-4 leading-tight relative z-30">
+                Happy Birthday Sara
+            </h1>
+<div class="font-cute text-text-pink text-8xl md:text-[12rem] leading-none glow-text relative z-30">
+                21
+            </div>
+<div class="flex justify-center gap-12 mt-8">
+<div class="ribbon-falling bg-kitty-pink h-16 w-5 rotate-[15deg] relative"></div>
+<div class="ribbon-falling bg-cute-purple h-20 w-5 rotate-[-5deg] relative -top-4"></div>
+<div class="ribbon-falling bg-kitty-pink h-14 w-5 rotate-[25deg] relative top-2"></div>
+<div class="ribbon-falling bg-cute-purple h-18 w-5 rotate-[-12deg] relative"></div>
+</div>
+</div>
+<div class="w-full flex flex-col items-center gap-6 mt-12">
+<div class="relative">
+<span class="material-symbols-outlined absolute -top-10 -left-8 text-4xl text-kitty-pink -rotate-12">cruelty_free</span>
+<span class="material-symbols-outlined absolute -top-6 -right-10 text-5xl text-kitty-pink rotate-12">cruelty_free</span>
+<a class="inline-block bg-text-pink hover:bg-[#d01150] text-white font-cute text-2xl md:text-3xl px-12 py-5 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 active:scale-95 border-4 border-white relative z-10 text-center decoration-0" href="saratwo.html">
+                    I'm 21!
+                </a>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 pointer-events-none z-20">
+<div class="balloon-wrap left-[45%] -top-[10px] scale-50 opacity-40">
+<div class="balloon-body bg-pink-100"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="balloon-wrap right-[5%] top-[50%] scale-75 rotate-[-20deg] opacity-40">
+<div class="balloon-body bg-purple-100"></div>
+<div class="balloon-string"></div>
+</div>
+<div class="ribbon-falling bg-kitty-pink top-[15%] left-[70%] rotate-[15deg] opacity-30"></div>
+<div class="ribbon-falling bg-cute-purple bottom-[40%] right-[10%] rotate-[-25deg] opacity-30"></div>
+<div class="ribbon-falling bg-kitty-pink top-[40%] left-[80%] rotate-[40deg] opacity-20"></div>
+<div class="ribbon-falling bg-cute-purple top-[70%] left-[10%] rotate-[-30deg] opacity-20"></div>
+</div>
+
+</body></html>
